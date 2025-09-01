@@ -1066,6 +1066,7 @@ def write_antora_component(report: RepoReport, dest_dir: Path, component_name: O
         f"name: {comp_name}\n"
         f"title: {comp_name}\n"
         f"version: {version}\n"
+        f"start_page: ROOT:index.adoc\n"
         f"nav:\n"
         f"  - modules/ROOT/nav.adoc\n",
         encoding="utf-8"
